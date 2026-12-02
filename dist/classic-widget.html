@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="author" content="Safeiooi" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#202624" />
+    <title>Marker Trader Widget</title>
+    <link rel="icon" href="./icons/favicon.svg" />
+    <link rel="manifest" href="./widget.webmanifest" />
+    <link rel="stylesheet" href="./base.css" />
+    <link rel="stylesheet" href="./widget.css" />
+  </head>
+  <body class="widget dark">
+    <header>
+      <a class="brand" href="./market.html" target="_blank" rel="noopener"
+        ><img src="./icons/favicon.svg" width="23" height="23" alt="" /><span
+          class="wordmark"
+          >Marker<span>Trader</span></span
+        ></a
+      >
+      <div id="wbuttons"></div>
+    </header>
+    <main id="widget" aria-label="วิดเจ็ตราคา"></main>
+    <footer class="maker-credit">
+      <a href="./credits/safeiooi" target="_blank" rel="noopener">เครดิต @Safeiooi</a>
+    </footer>
+    <details id="controls">
+      <summary>ปรับแต่งวิดเจ็ต</summary>
+      <div id="fields"></div>
+    </details>
+    <dialog id="help">
+      <h2>ติดตั้งวิดเจ็ต</h2>
+      <div id="helpbody"></div>
+      <form method="dialog"><button class="lightbtn">ปิด</button></form>
+    </dialog>
+    <div id="toast" class="toast" role="status" hidden></div>
+    <script type="module" src="./classic-widget.mjs"></script>
+  </body>
+</html>

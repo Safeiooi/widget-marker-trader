@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="author" content="Safeiooi" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#1c201e" />
+    <meta
+      name="description"
+      content="ติดตามคู่เงิน โลหะ และคริปโตบนกราฟ ตั้งราคาแจ้งเตือน และสร้างวิดเจ็ตสำหรับหน้าจอของคุณ"
+    />
+    <title>Marker Trader — เทอร์มินัลตลาด</title>
+    <link rel="icon" href="./icons/favicon.svg" />
+    <link rel="manifest" href="./widget.webmanifest" />
+    <link rel="stylesheet" href="./base.css" />
+    <link rel="stylesheet" href="./terminal.css" />
+  </head>
+  <body>
+    <header class="top">
+      <div class="topinner">
+        <a class="brand" href="./index.html" aria-label="กลับสตูดิโอวิดเจ็ต"
+          ><img alt="" width="32" height="32" src="./icons/favicon.svg" /><span
+            class="wordmark"
+            >Marker<span>Trader</span></span
+          ></a
+        >
+        <nav aria-label="เมนูหลัก" id="nav"></nav>
+        <button
+          class="darkbtn settings"
+          data-act="settings"
+          title="ตั้งค่าและแหล่งข้อมูล"
+        ></button>
+      </div>
+    </header>
+    <main id="main"></main>
+    <footer class="footer">
+      <div class="maker-credit">
+        <a href="./credits/safeiooi">เครดิตผู้พัฒนา · @Safeiooi</a>
+        <a href="mailto:kamphon203@gmail.com">kamphon203@gmail.com</a>
+      </div>
+      <span><a href="./PLAN.md" download>แผนพัฒนา</a> <b>·</b>
+        <a href="./marker-trader.zip" download>ดาวน์โหลดชุดแจกจ่าย</a></span
+      >
+    </footer>
+    <dialog id="dialog">
+      <div class="dialoginner">
+        <div class="dialogtop">
+          <h2 id="dialogTitle"></h2>
+          <button class="iconbtn" data-act="close" aria-label="ปิด">×</button>
+        </div>
+        <div id="dialogBody"></div>
+      </div>
+    </dialog>
+    <div id="toast" class="toast" role="status" hidden></div>
+    <noscript>กรุณาเปิด JavaScript เพื่อใช้งาน Marker Trader</noscript>
+    <script type="module" src="./terminal.mjs"></script>
+  </body>
+</html>

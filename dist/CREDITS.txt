@@ -1,0 +1,9 @@
+Marker Trader Widget Studio
+
+ผู้พัฒนา: Safeiooi
+GitHub: https://github.com/Safeiooi
+อีเมลติดต่อ: kamphon203@gmail.com
+เว็บต้นฉบับ: https://marker-trader-studio.vercel.app/
+หน้าเครดิต: https://marker-trader-studio.vercel.app/credits/safeiooi
+
+เมื่อแจกจ่ายสำเนาหรือส่วนสำคัญของซอฟต์แวร์ ให้แนบประกาศลิขสิทธิ์และข้อความใบอนุญาต MIT ในไฟล์ LICENSE ไปด้วย ดูเครดิตข้อมูลตลาด แบบอักษร และ WebView2 ใน GUIDE.md, fonts/ และ desktop/

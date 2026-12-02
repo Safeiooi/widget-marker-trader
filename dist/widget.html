@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="author" content="Safeiooi" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#101018" />
+    <title>Marker Trader Widget</title>
+    <link rel="icon" href="./icons/studio.svg" />
+    <link rel="manifest" href="./widget.webmanifest" />
+    <link rel="stylesheet" href="./desk.css" />
+  </head>
+  <body class="standalone">
+    <header class="winbar">
+      <button class="dragbar" id="dragbar" title="ลากหน้าต่าง">
+        <img width="19" height="19" src="./icons/studio.svg" alt="" />Marker
+        Trader
+      </button>
+      <div id="winbuttons"></div>
+    </header>
+    <main id="widgetview"></main>
+    <div id="winsettings" hidden>
+      <div id="insbody"></div>
+      <div class="maker-credit"><span>พัฒนาโดย <a href="https://github.com/Safeiooi" target="_blank" rel="noopener" aria-label="GitHub ของ Safeiooi">@Safeiooi</a></span><span>ติดต่อ <a href="mailto:kamphon203@gmail.com" target="_blank" rel="noopener">kamphon203@gmail.com</a></span></div>
+    </div>
+    <dialog id="dialog">
+      <div class="dialogbar">
+        <h2 id="dt"></h2>
+        <button class="square" data-act="close" aria-label="ปิด">×</button>
+      </div>
+      <div id="db"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+    <script type="module" src="./desk.mjs"></script>
+  </body>
+</html>

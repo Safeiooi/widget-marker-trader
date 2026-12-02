@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="th">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="author" content="Safeiooi" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="theme-color" content="#101018" />
+    <meta
+      name="description"
+      content="ออกแบบวิดเจ็ตติดตามหุ้น Forex โลหะ และคริปโต พร้อมมาสคอตพิกเซลสำหรับเว็บและ Windows"
+    />
+    <title>Widget Studio · Marker Trader</title>
+    <link rel="icon" href="./icons/studio.svg" />
+    <link rel="manifest" href="./widget.webmanifest" />
+    <link rel="stylesheet" href="./desk.css" />
+  </head>
+  <body>
+    <header class="appbar">
+      <div class="appinner">
+        <a class="brandnew" href="./index.html" aria-label="Marker Trader"
+          ><img src="./icons/studio.svg" width="31" height="31" alt="" /><span
+            >Marker<span>Trader</span></span
+          ></a
+        >
+        <nav class="topnav" aria-label="เมนูหลัก">
+          <a class="current" aria-current="page" href="./index.html"
+            ><i data-icon="widgets"></i>สตูดิโอวิดเจ็ต</a
+          ><a href="./market.html"><i data-icon="candles"></i>ภาพรวมตลาด</a
+          ><a href="./market.html#alerts"><i data-icon="bell"></i>แจ้งเตือน</a>
+          <a href="./credits/safeiooi">เครดิต</a>
+        </nav>
+        <div class="clockbox">
+          <i data-icon="clock"></i><time id="time">--:--</time
+          ><small>ICT</small>
+        </div>
+        <button
+          class="square"
+          data-act="data"
+          title="แหล่งข้อมูลและ API"
+          aria-label="แหล่งข้อมูลและ API"
+        >
+          <i data-icon="sliders"></i>
+        </button>
+      </div>
+    </header>
+    <main class="studio-shell">
+      <section class="hero">
+        <div>
+          <h1>Widget Studio<span aria-hidden="true">.</span></h1>
+          <p>ออกแบบวิดเจ็ตติดตามราคา สำหรับเว็บและเดสก์ท็อปของคุณ</p>
+        </div>
+        <div class="hero-actions">
+          <a
+            class="btn secondary"
+            href="./downloads/MarkerTrader-Windows-x64.exe"
+            download
+            ><i data-icon="windows"></i>ดาวน์โหลด .exe</a
+          ><button class="btn primary" data-act="add">
+            <i data-icon="plus"></i>เพิ่มวิดเจ็ต
+          </button>
+        </div>
+      </section>
+      <div class="deskgrid">
+        <div class="studio-left">
+          <section class="workpanel" id="workpanel">
+            <header class="panelbar">
+              <div class="paneltitle">
+                <i data-icon="screen"></i>
+                <h2>โต๊ะวิดเจ็ต</h2>
+              </div>
+              <div class="bar-right">
+                <span class="saved" id="saved"><i></i>บันทึกในเครื่อง</span
+                ><button
+                  class="square small"
+                  data-act="grid"
+                  aria-label="เปิดหรือปิดเส้นตาราง"
+                  aria-pressed="false"
+                  title="เส้นตาราง"
+                >
+                  <i data-icon="grid"></i></button
+                ><button
+                  class="square small"
+                  data-act="expand"
+                  aria-label="ขยายพื้นที่จัดวาง"
+                  title="ขยายพื้นที่จัดวาง"
+                >
+                  <i data-icon="expand"></i>
+                </button>
+              </div>
+            </header>
+            <div id="stage" class="stage" aria-label="โต๊ะจัดวางวิดเจ็ต"></div>
+            <div class="stagefoot">
+              <span
+                ><i data-icon="move"></i>ลากเพื่อจัดวาง
+                <span class="kbdhint">· ใช้ปุ่มลูกศรเพื่อขยับ</span></span
+              ><span id="count"></span>
+            </div>
+          </section>
+          <section class="templates">
+            <div class="section-title">
+              <div class="paneltitle">
+                <i data-icon="layers"></i>
+                <h2>คลังสไตล์</h2>
+              </div>
+              <span>ใช้กับวิดเจ็ตที่เลือก</span>
+            </div>
+            <div id="presets"></div>
+          </section>
+        </div>
+        <aside class="inspector">
+          <header class="panelbar">
+            <div class="paneltitle">
+              <i data-icon="sliders"></i>
+              <h2>ปรับแต่งวิดเจ็ต</h2>
+            </div>
+            <button
+              class="square small"
+              data-act="menu"
+              aria-label="จัดการวิดเจ็ต"
+              title="จัดการวิดเจ็ต"
+            >
+              <i data-icon="more"></i>
+            </button>
+          </header>
+          <div id="insbody"></div>
+        </aside>
+      </div>
+    </main>
+    <footer class="deskfooter">
+      <div class="maker-credit">
+        <a href="./credits/safeiooi">เครดิตผู้พัฒนา · @Safeiooi</a>
+        <a href="mailto:kamphon203@gmail.com">kamphon203@gmail.com</a>
+      </div>
+      <div>
+        <a href="./GUIDE.md">คู่มือ</a><a href="./PLAN.md">แผนงาน</a
+        ><a href="./marker-trader.zip" download>ชุดแจกจ่าย ZIP</a>
+      </div>
+    </footer>
+    <dialog id="dialog">
+      <div class="dialogbar">
+        <h2 id="dt"></h2>
+        <button class="square" data-act="close" aria-label="ปิด">
+          <i data-icon="x"></i>
+        </button>
+      </div>
+      <div id="db"></div>
+    </dialog>
+    <div id="toast" role="status" hidden></div>
+    <noscript>เปิด JavaScript เพื่อจัดวิดเจ็ต</noscript>
+    <script type="module" src="./desk.mjs"></script>
+  </body>
+</html>
